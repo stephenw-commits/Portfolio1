@@ -1,6 +1,6 @@
-# Hi, I'm (your name) 👋
+# Hi, I'm Stephen Scott 👋
 
-**(Your major) student · Future data analyst**
+**Finance student · Future data analyst**
 
 <!-- Mission 3: put your photo on the line below. -->
 (Your photo goes here.)
@@ -16,10 +16,10 @@
 
 | Skill | My level (1–5) |
 | --- | --- |
-| Excel | 3 |
-| Python | 1 |
-| Data visualization | 2 |
-| Machine learning | 1 |
+| Excel | 4 |
+| Python | 4 |
+| Data visualization | 4 |
+| Machine learning | 4 |
 | Presenting to a team | 3 |
 
 ## My projects
