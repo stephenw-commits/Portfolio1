@@ -26,6 +26,7 @@
 <!-- Mission 2: this link works once you create projects/project-1.md -->
 - [My first project](projects/project-1.md)
 - [My second project](projects/project-2.md)
+- [My Step 4 project](projects/Copy_of_Step_4_Regularized_Regression.ipynb)
 ## Contact
 
 - LinkedIn: (paste your LinkedIn link here, or delete this line)
