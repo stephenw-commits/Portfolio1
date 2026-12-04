@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Predicting which SignalBay Wireless customers are likely to cancel using a decision tree in Python.">
+    <title>Predicting Which Customers Will Leave</title>
+
+    <style>
+        :root {
+            --navy: #172b42;
+            --blue: #356b91;
+            --light-blue: #eaf1f7;
+            --background: #f4f6f9;
+            --white: #ffffff;
+            --text: #334155;
+            --muted: #64748b;
+            --border: #e2e8f0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background-color: var(--background);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        a {
+            color: var(--blue);
+            text-decoration: none;
+        }
+
+        a:focus-visible {
+            outline: 3px solid var(--blue);
+            outline-offset: 5px;
+        }
+
+        header {
+            background: linear-gradient(135deg, #172b42, #294c68);
+            color: var(--white);
+            padding: 75px 24px;
+        }
+
+        .hero {
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .back-link {
+            display: inline-block;
+            color: #dce7f0;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 30px;
+            transition: color 0.2s;
+        }
+
+        .back-link:hover {
+            color: var(--white);
+            text-decoration: underline;
+        }
+
+        .back-link:focus-visible {
+            outline-color: var(--white);
+        }
+
+        h1 {
+            font-size: clamp(36px, 6vw, 58px);
+            line-height: 1.2;
+            letter-spacing: -1.5px;
+            margin-bottom: 15px;
+        }
+
+        main {
+            max-width: 1048px;
+            margin: 40px auto;
+            padding: 0 24px;
+        }
+
+        section {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 32px;
+            margin-bottom: 24px;
+            box-shadow: 0 3px 12px rgba(23, 43, 66, 0.03);
+            scroll-margin-top: 24px;
+        }
+
+        h2 {
+            font-size: 25px;
+            color: var(--navy);
+            letter-spacing: -0.5px;
+            margin-bottom: 24px;
+        }
+
+        h2::after {
+            content: "";
+            display: block;
+            width: 40px;
+            height: 3px;
+            background: var(--blue);
+            border-radius: 3px;
+            margin-top: 10px;
+        }
+
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill-tag {
+            background: var(--light-blue);
+            color: #294c68;
+            border: 1px solid #dce7f0;
+            border-radius: 6px;
+            padding: 8px 14px;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        @media (max-width: 650px) {
+            header {
+                padding: 45px 24px;
+            }
+
+            .back-link {
+                margin-bottom: 24px;
+                font-size: 13px;
+            }
+
+            main {
+                margin-top: 24px;
+                padding: 0 16px;
+            }
+
+            section {
+                padding: 24px;
+                margin-bottom: 18px;
+            }
+
+            h2 {
+                font-size: 22px;
+            }
+
+            .skill-tag {
+                font-size: 13px;
+                padding: 7px 11px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            * {
+                transition: none !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="hero">
+
+            <a class="back-link" href="../index.html">
+                &larr; Back to my portfolio
+            </a>
+
+            <h1>Predicting Which Customers Will Leave</h1>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Business Question -->
+        <section id="business-question">
+            <h2>The Business Question</h2>
+
+            <p>
+                Which SignalBay Wireless customers are likely to cancel?
+            </p>
+        </section>
+
+        <!-- Data -->
+        <section id="data">
+            <h2>The Data</h2>
+
+            <p>
+                2,400 practice customers with their contract,
+                monthly charge and support calls.
+            </p>
+        </section>
+
+        <!-- Methodology -->
+        <section id="methodology">
+            <h2>What I Did</h2>
+
+            <p>
+                I trained a decision tree in Python to sort
+                customers into "stay" and "leave".
+            </p>
+        </section>
+
+        <!-- Findings -->
+        <section id="findings">
+            <h2>What I Found</h2>
+
+            <p>
+                Customers on month-to-month contracts who call
+                support often are the most likely to leave.
+            </p>
+        </section>
+
+        <!-- Business Impact -->
+        <section id="business-impact">
+            <h2>Why It Matters</h2>
+
+            <p>
+                The company can call these customers first and
+                fix their problems before they cancel.
+            </p>
+        </section>
+
+        <!-- Tools -->
+        <section id="tools">
+            <h2>Tools</h2>
+
+            <div class="skills-container">
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">pandas</span>
+                <span class="skill-tag">scikit-learn</span>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>
